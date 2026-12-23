@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11120E">
+
+    <title>IOYA Secret Archives</title>
+    <meta name="description" content="The IOYA SMP memory archive. Every adventure, every moment, preserved.">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/archives.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">IOYA<span>.</span> SMP</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#mods">Mods</a>
+            <a href="tutorial.html">Tutorial</a>
+            <a href="archives.html" class="nav-cta" aria-current="page">Archives</a>
+        </div>
+    </nav>
+
+
+    <main class="archive-page">
+
+        <!-- ARCHIVE INTRO -->
+        <header class="archive-header">
+
+            <div class="archive-header-top">
+                <span class="archive-label">
+                    <span class="status-dot"></span>
+                    IOYA SMP / CENTRAL MEMORY RECORD
+                </span>
+
+                <span class="archive-index">ARCHIVE NO. 001</span>
+            </div>
+
+            <div class="archive-heading">
+                <div>
+                    <p class="archive-kicker">THE WORLD OF IOYA SMP</p>
+
+                    <h1>
+                        EVERY MOMENT.<br>
+                        <span>KEPT ALIVE.</span>
+                    </h1>
+                </div>
+
+                <div class="archive-intro">
+                    <p>
+                        The battles, the builds, the chaos, and everything
+                        in between. A record of the world we've created
+                        together.
+                    </p>
+
+                    <a href="#memory-library" class="primary-button">
+                        Open the archive <span aria-hidden="true">↘</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="archive-header-bottom">
+                <span>IOYA SMP // MEMORY DIVISION</span>
+                <span>ALL RECORDS PRESERVED</span>
+                <span>STATUS: ACTIVE</span>
+            </div>
+
+        </header>
+
+
+        <!-- ARCHIVE STATISTICS -->
+        <section class="archive-overview" aria-label="Archive statistics">
+
+            <div class="overview-heading">
+                <span class="section-number">00 / DATABASE OVERVIEW</span>
+
+                <span class="overview-status">
+                    <span class="status-dot"></span>
+                    DATABASE ACTIVE
+                </span>
+            </div>
+
+            <div class="overview-stats">
+
+                <article class="overview-stat">
+                    <span class="stat-value" id="totalMemories">0</span>
+                    <span class="stat-label">TOTAL RECORDS</span>
+                </article>
+
+                <article class="overview-stat">
+                    <span class="stat-value" id="totalPhotos">0</span>
+                    <span class="stat-label">PHOTOGRAPHS</span>
+                </article>
+
+                <article class="overview-stat">
+                    <span class="stat-value" id="totalVideos">0</span>
+                    <span class="stat-label">VIDEO RECORDINGS</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEMORY LIBRARY -->
+        <section class="memory-library" id="memory-library">
+
+            <div class="library-heading">
+
+                <div>
+                    <span class="section-number">01 / THE COLLECTION</span>
+
+                    <h2>MEMORY <span>DATABASE.</span></h2>
+
+                    <p>
+                        Browse the recorded history of IOYA SMP.
+                        Every file has a story.
+                    </p>
+                </div>
+
+                <span class="library-code">IOYA-DB / 001</span>
+
+            </div>
+
+
+            <!-- LIBRARY TOOLBAR -->
+            <div class="library-toolbar">
+
+                <label class="search-box">
+                    <span aria-hidden="true">⌕</span>
+
+                    <input
+                        type="search"
+                        id="memorySearch"
+                        placeholder="Search the archive..."
+                        autocomplete="off"
+                        aria-label="Search memories"
+                    >
+                </label>
+
+
+                <div class="library-options">
+
+                    <!-- FILTERS -->
+                    <div class="memory-filters" aria-label="Filter memories">
+
+                        <button
+                            class="filter-btn active"
+                            type="button"
+                            data-filter="all"
+                            aria-pressed="true"
+                        >
+                            All
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-filter="photo"
+                            aria-pressed="false"
+                        >
+                            Photos
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-filter="video"
+                            aria-pressed="false"
+                        >
+                            Videos
+                        </button>
+
+                    </div>
+
+
+                    <!-- SORT -->
+                    <label class="sort-control">
+                        <span>SORT</span>
+
+                        <select
+                            id="memorySort"
+                            aria-label="Sort memories"
+                        >
+                            <option value="oldest">Oldest first</option>
+                            <option value="newest">Newest first</option>
+                        </select>
+                    </label>
+
+
+                    <!-- SURPRISE ME -->
+                    <button
+                        class="surprise-btn"
+                        id="surpriseMe"
+                        type="button"
+                    >
+                        <span aria-hidden="true">✳</span>
+                        SURPRISE ME
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MEMORY RESULTS -->
+            <div class="library-result-info">
+                <span id="memoryCount">0 RECORDS FOUND</span>
+                <span>IOYA SMP / ARCHIVE ACCESS</span>
+            </div>
+
+
+            <!-- MEMORY GRID -->
+            <div class="memory-grid" id="memoryGrid">
+
+                <div class="memory-loading">
+                    <span class="loading-dot"></span>
+                    <p>ACCESSING MEMORY DATABASE...</p>
+                </div>
+
+            </div>
+
+
+            <!-- EMPTY STATE -->
+            <div class="memory-empty" id="memoryEmpty" hidden>
+
+                <span class="empty-code">ERROR / 404</span>
+
+                <h3>NO RECORDS FOUND.</h3>
+
+                <p>
+                    No memories match your search. Try another keyword
+                    or change the filters.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ARCHIVE ENDING -->
+        <section class="archive-ending">
+
+            <span class="section-number">02 / END OF RECORD</span>
+
+            <div class="ending-content">
+
+                <h2>
+                    THIS ISN'T<br>
+                    <span>THE END.</span>
+                </h2>
+
+                <p>
+                    The world keeps moving. New adventures will happen,
+                    new stories will be written, and this archive will
+                    keep growing.
+                </p>
+
+                <a href="index.html" class="secondary-button">
+                    Return to IOYA SMP
+                </a>
+
+            </div>
+
+            <span class="ending-stamp">MORE TO COME / IOYA</span>
+
+        </section>
+
+    </main>
+
+
+    <!-- MEMORY VIEWER -->
+    <div
+        class="memory-viewer"
+        id="memoryViewer"
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Memory details"
+    >
+
+        <button
+            class="viewer-close"
+            id="viewerClose"
+            type="button"
+            aria-label="Close memory viewer"
+        >
+            ×
+        </button>
+
+        <div class="viewer-layout">
+
+            <div class="viewer-media" id="viewerContent">
+                <!-- Media is inserted by archives.js -->
+            </div>
+
+            <aside class="viewer-details">
+
+                <span class="viewer-label">
+                    IOYA SMP / MEMORY RECORD
+                </span>
+
+                <h2 id="viewerTitle">MEMORY DETAILS</h2>
+
+                <p id="viewerDescription"></p>
+
+
+                <!-- MEMORY METADATA -->
+                <div class="viewer-metadata">
+
+                    <div class="metadata-row">
+                        <span>FILENAME</span>
+                        <span id="viewerFilename">—</span>
+                    </div>
+
+                    <div class="metadata-row">
+                        <span>DATE</span>
+                        <span id="viewerDate">—</span>
+                    </div>
+
+                    <div class="metadata-row">
+                        <span>TIME</span>
+                        <span id="viewerTime">—</span>
+                    </div>
+
+                    <div class="metadata-row">
+                        <span>FILE SIZE</span>
+                        <span id="viewerSize">—</span>
+                    </div>
+
+                    <div class="metadata-row">
+                        <span>FORMAT</span>
+                        <span id="viewerFormat">—</span>
+                    </div>
+
+                    <div class="metadata-row">
+                        <span>MEDIA TYPE</span>
+                        <span id="viewerType">—</span>
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO PART NAVIGATION -->
+                <div class="viewer-navigation" id="viewerNavigation">
+                    <!-- Video part navigation is inserted by archives.js -->
+                </div>
+
+            </aside>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-brand">IOYA<span>.</span> SMP</div>
+
+        <p>Every memory has a place here.</p>
+
+        <p>© IOYA SMP</p>
+
+    </footer>
+
+
+    <!-- ARCHIVE JAVASCRIPT -->
+    <script src="../js/archives.js" defer></script>
+
+</body>
+</html>
