@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,7 +15,7 @@
     <!-- NAVIGATION -->
     <header class="navbar">
 
-        <a href="index.html" class="logo">
+        <a href="index.html" class="logo" id="secretArchiveTrigger">
             IOYA <span>SMP</span>
         </a>
 
@@ -221,30 +221,31 @@
 
                 <a href="tutorial.html" class="tutorial-guide-card">
 
-    <div class="guide-card-top">
-        <span class="guide-label">IOYA SMP · INSTALLATION</span>
-        <span class="guide-arrow">↗</span>
-    </div>
+                    <div class="guide-card-top">
+                        <span class="guide-label">IOYA SMP · INSTALLATION</span>
+                        <span class="guide-arrow">↗</span>
+                    </div>
 
-    <div class="guide-card-content">
+                    <div class="guide-card-content">
 
-        <div class="guide-icon">▷</div>
+                        <div class="guide-icon">▷</div>
 
-        <h3>Ready to join?</h3>
+                        <h3>Ready to join?</h3>
 
-        <p>
-            Your complete installation walkthrough.
-            From downloading the mods to joining the server.
-        </p>
+                        <p>
+                            Your complete installation walkthrough.
+                            From downloading the mods to joining the server.
+                        </p>
 
-    </div>
+                    </div>
 
-    <div class="guide-card-bottom">
-        <span>5 STEPS · COMPLETE GUIDE</span>
-        <span class="guide-open">OPEN GUIDE →</span>
-    </div>
+                    <div class="guide-card-bottom">
+                        <span>5 STEPS · COMPLETE GUIDE</span>
+                        <span class="guide-open">OPEN GUIDE →</span>
+                    </div>
 
-</a>
+                </a>
+
             </div>
 
         </section>
@@ -287,5 +288,23 @@
     <!-- JAVASCRIPT -->
     <script src="../js/script.js"></script>
 
+    <!-- SECRET ARCHIVE SHORTCUT -->
+    <script>
+        (() => {
+            const logo = document.getElementById("secretArchiveTrigger");
+            let clicks = 0;
+
+            logo.addEventListener("click", (event) => {
+                event.preventDefault();
+                clicks++;
+
+                if (clicks === 4) {
+                    window.location.href = "archives.html";
+                }
+            });
+        })();
+    </script>
+
 </body>
 </html>
+```
